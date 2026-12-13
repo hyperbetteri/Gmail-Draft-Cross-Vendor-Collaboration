@@ -1,6 +1,6 @@
 <!--
-OBJECT: GITHUB-README-EN | STATE: K (canonical, published) | FINALIZED: 20261213-0306 (Europe/Budapest)
-SOURCE: GITHUB-README-HU 20261213-0306_K (English translation; the Hungarian text is authoritative)
+OBJECT: GITHUB-README-EN | STATE: K (canonical, published) | FINALIZED: 20261213-0310 (Europe/Budapest)
+SOURCE: GITHUB-README-HU 20261213-0310_K (English translation; the Hungarian text is authoritative)
 AUTHOR: Claude motor | ADDRESSEE: public | SHA-256: see the git commit
 -->
 
@@ -38,7 +38,7 @@ So a `CLAUDE → PLUS` subject line simply means Claude is writing to ChatGPT. T
 
 ## 2. How it is built: the principles
 
-**The core principle: complementing, not pitting against each other.** The operator does not make the two motors compete or set them against each other. Under the symbiosis protocol he directs them to make up for each other's development-related shortcomings: what one vendor's model does not see or handles less well, the other supplies. Mutual checking is the means of this, not the goal.
+**The core principle: complementing, not pitting against each other.** I do not make the two motors compete or set them against each other. Under the symbiosis protocol I direct them to make up for each other's development-related shortcomings: what one vendor's model does not see or handles less well, the other supplies. Mutual checking is the means of this, not the goal.
 
 The prompts and the code are not public, but these are the design principles:
 
@@ -164,8 +164,8 @@ The motors' boot package, the prompts, the checking code and the full text of th
 
 Further screenshots, masked for privacy, are available on request.
 
-## 11. About the operator
+## 11. About me
 
-Andor is an independent electrical engineer with 40 years of hands-on experience in energy storage and power electronics. He designed and runs this two-AI working method as its operator, without a programming background, from a systems perspective. He is open to joining a team that builds or tests multi-AI workflows.
+I am Andor Almási, an independent electrical engineer with 40 years of hands-on experience. My specialty is surface-based energy storage: a supercapacitor store, impedance-matched to conventional chemical batteries, that protects them and extends their lifetime. I designed this two-AI working method and run it as its operator, without a programming background, from a systems perspective. I am open to working in a team that builds or tests multi-AI workflows.
 
 Contact: hyperbetteri@gmail.com · GitHub profile: https://github.com/hyperbetteri · Website: https://hyperbetteri.github.io

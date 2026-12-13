@@ -1,6 +1,6 @@
 <!--
-OBJEKTUM: GITHUB-README-HU | ÁLLAPOT: K (kanonikus, közzétett) | VÉGLEGESÍTVE: 20261213-0306 (Europe/Budapest)
-SZÜLŐ: 20261213-0258_K | MÓDOSÍTÁS: 2. pont: az alapelv (kiegészítés, nem ütköztetés); 11. pont rövidítve, elérhetőséggel
+OBJEKTUM: GITHUB-README-HU | ÁLLAPOT: K (kanonikus, közzétett) | VÉGLEGESÍTVE: 20261213-0310 (Europe/Budapest)
+SZÜLŐ: 20261213-0306_K | MÓDOSÍTÁS: 2. pont alapelve és 11. pont első személyben; 11. pont: felület alapú energiatárolás
 SZERZŐ: Claude motor | CÍMZETT: nyilvános | SHA-256: lásd a git-commitot
 -->
 
@@ -38,7 +38,7 @@ Egy `CLAUDE → PLUS` tárgysor tehát egyszerűen azt jelenti, hogy a Claude í
 
 ## 2. Hogyan épül fel: az elvek
 
-**Az alapelv: kiegészítés, nem ütköztetés.** Az operátor nem versenyezteti és nem egymás ellen állítja a két motort. A szimbiózis-protokoll szerint arra irányítja őket, hogy pótolják egymás fejlesztésből adódó hiányosságait: amit az egyik gyártó modellje nem lát vagy gyengébben old meg, azt a másik kiegészíti. A kölcsönös ellenőrzés ennek az eszköze, nem a célja.
+**Az alapelv: kiegészítés, nem ütköztetés.** Nem versenyeztetem és nem állítom egymás ellen a két motort. A szimbiózis-protokoll szerint arra irányítom őket, hogy pótolják egymás fejlesztésből adódó hiányosságait: amit az egyik gyártó modellje nem lát vagy gyengébben old meg, azt a másik kiegészíti. A kölcsönös ellenőrzés ennek az eszköze, nem a célja.
 
 A promptok és a kód nem nyilvánosak, a tervezési elvek viszont ezek:
 
@@ -164,8 +164,8 @@ A motorok indítócsomagja, a promptok, az ellenőrző kód és a piszkozatok te
 
 További, adatvédelmi okból kitakart képernyőfotók kérésre megtekinthetők.
 
-## 11. Az operátorról
+## 11. Rólam
 
-Andor független villamosmérnök, 40 év gyakorlattal az energiatárolás és a teljesítményelektronika területén. Ezt a két MI-s munkamódszert programozói háttér nélkül, rendszerszemléletből tervezte meg és működteti, operátorként. Nyitott arra, hogy csatlakozzon egy csapathoz, amely több MI-s munkafolyamatokat épít vagy tesztel.
+Almási Andor vagyok, független villamosmérnök, 40 év gyakorlattal. A szakterületem a felület alapú energiatárolás: szuperkondenzátoros tároló, amelyet impedanciaillesztéssel kapcsolok a hagyományos kémiai akkumulátorokhoz, hogy védje őket és növelje az élettartamukat. Ezt a két MI-s munkamódszert én terveztem meg, és operátorként én működtetem, programozói háttér nélkül, rendszerszemléletből. Nyitott vagyok arra, hogy csapatban dolgozzam olyanokkal, akik több MI-s munkafolyamatokat építenek vagy tesztelnek.
 
 Elérhetőség: hyperbetteri@gmail.com · GitHub-profil: https://github.com/hyperbetteri · Weboldal: https://hyperbetteri.github.io
