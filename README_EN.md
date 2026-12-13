@@ -1,6 +1,6 @@
 <!--
-OBJECT: GITHUB-README-EN | STATE: K (canonical, published) | FINALIZED: 20261213-0331 (Europe/Budapest)
-SOURCE: GITHUB-README-HU 20261213-0331_K (English translation; the Hungarian text is authoritative)
+OBJECT: GITHUB-README-EN | STATE: K (canonical, published) | FINALIZED: 20261213-0350 (Europe/Budapest)
+SOURCE: GITHUB-README-HU 20261213-0350_K (English translation; the Hungarian text is authoritative)
 AUTHOR: Claude motor | ADDRESSEE: public | SHA-256: see the git commit
 -->
 
@@ -170,7 +170,7 @@ Further screenshots, masked for privacy, are available on request.
 
 ## 11. About me
 
-I am Andor Almási, an independent electrical engineer with 40 years of hands-on experience. My specialty is surface-based energy storage: a supercapacitor store that I couple to conventional chemical batteries through impedance matching. It can be sized for any chemical storage, protects the battery packs and extends their lifetime. Such an off-grid system has been running in my own workshop since late 2021: 768 permanently connected 3000 F supercapacitors alongside a LiFePO4 battery bank of more than 100 kWh.
+I am Andor Almási, an independent electrical engineer with 40 years of hands-on experience. My specialty is surface-based energy storage: a supercapacitor store that I couple to conventional chemical batteries through impedance matching. It can be sized for any chemical storage, protects the battery packs and extends their lifetime. In my own workshop this store has been running since 2020, in its final form since late 2021: 768 permanently connected 3000 F supercapacitors, today alongside a LiFePO4 battery bank of more than 100 kWh, in an off-grid solar system.
 
 I designed this two-AI working method and run it as its operator, without a programming background, relying on a systems perspective. I am open to working in a team that builds or tests workflows connecting several AI systems.
 

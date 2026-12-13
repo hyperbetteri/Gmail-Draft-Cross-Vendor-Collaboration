@@ -1,6 +1,6 @@
 <!--
-OBJEKTUM: GITHUB-README-HU | ÁLLAPOT: K (kanonikus, közzétett) | VÉGLEGESÍTVE: 20261213-0331 (Europe/Budapest)
-SZÜLŐ: 20261213-0310_K | MÓDOSÍTÁS: Plus motor magyarosított, első személyű átirata, Claude motor javításaival; 11. pont technikai pontosítása
+OBJEKTUM: GITHUB-README-HU | ÁLLAPOT: K (kanonikus, közzétett) | VÉGLEGESÍTVE: 20261213-0350 (Europe/Budapest)
+SZÜLŐ: 20261213-0331_K | MÓDOSÍTÁS: 11. pont: a műhelyi tároló működésének kezdete (2020) és végleges formája (2021 vége)
 SZERZŐ: Plus motor, Claude motor | CÍMZETT: nyilvános | SHA-256: lásd a git-commitot
 -->
 
@@ -170,7 +170,7 @@ További, adatvédelmi okból kitakart képernyőfotókat kérésre lehet megtek
 
 ## 11. Rólam
 
-Almási Andor vagyok, független villamosmérnök, 40 év gyakorlattal. A szakterületem a felület alapú energiatárolás: szuperkondenzátoros tároló, amelyet impedanciaillesztéssel csatolok a hagyományos kémiai akkumulátorokhoz. A megoldás bármilyen kémiai tárolóhoz méretezhető, védi az akkumulátorcsomagokat, és növeli az élettartamukat. A saját műhelyemben 2021 vége óta működik egy ilyen szigetüzemű rendszer: 768 állandóan bekötött, 3000 F-os szuperkondenzátor, egy 100 kWh-nál nagyobb LiFePO4 akkumulátortelep mellett.
+Almási Andor vagyok, független villamosmérnök, 40 év gyakorlattal. A szakterületem a felület alapú energiatárolás: szuperkondenzátoros tároló, amelyet impedanciaillesztéssel csatolok a hagyományos kémiai akkumulátorokhoz. A megoldás bármilyen kémiai tárolóhoz méretezhető, védi az akkumulátorcsomagokat, és növeli az élettartamukat. A saját műhelyemben ez a tároló 2020 óta működik, 2021 vége óta végleges formájában: 768 állandóan bekötött, 3000 F-os szuperkondenzátor, ma egy 100 kWh-nál nagyobb LiFePO4 akkumulátortelep mellett, szigetüzemű napenergia-rendszerben.
 
 Ezt a két MI-re épülő munkamódszert én terveztem meg, és operátorként én működtetem, programozói háttér nélkül, rendszerszemléletre támaszkodva. Nyitott vagyok arra, hogy olyan csapatban dolgozzak, amely több MI-t összekapcsoló munkafolyamatokat épít vagy tesztel.
 
