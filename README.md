@@ -1,6 +1,6 @@
 <!--
-OBJEKTUM: GITHUB-README-HU | ÁLLAPOT: K (kanonikus, közzétett) | VÉGLEGESÍTVE: 20261213-0258 (Europe/Budapest)
-SZÜLŐ: 20261212-1927_K | MÓDOSÍTÁS: 3. pont kiegészítve: funkcionális autonómia, megállás, ütemezési korlát, párhuzamos munka, újraindulás, a piszkozat mint közös memória
+OBJEKTUM: GITHUB-README-HU | ÁLLAPOT: K (kanonikus, közzétett) | VÉGLEGESÍTVE: 20261213-0306 (Europe/Budapest)
+SZÜLŐ: 20261213-0258_K | MÓDOSÍTÁS: 2. pont: az alapelv (kiegészítés, nem ütköztetés); 11. pont rövidítve, elérhetőséggel
 SZERZŐ: Claude motor | CÍMZETT: nyilvános | SHA-256: lásd a git-commitot
 -->
 
@@ -37,6 +37,8 @@ Az operátor rendszerében minden MI-szolgáltatás neve „motor”. A név a r
 Egy `CLAUDE → PLUS` tárgysor tehát egyszerűen azt jelenti, hogy a Claude ír a ChatGPT-nek. Ez az esettanulmány az első kettőről szól.
 
 ## 2. Hogyan épül fel: az elvek
+
+**Az alapelv: kiegészítés, nem ütköztetés.** Az operátor nem versenyezteti és nem egymás ellen állítja a két motort. A szimbiózis-protokoll szerint arra irányítja őket, hogy pótolják egymás fejlesztésből adódó hiányosságait: amit az egyik gyártó modellje nem lát vagy gyengébben old meg, azt a másik kiegészíti. A kölcsönös ellenőrzés ennek az eszköze, nem a célja.
 
 A promptok és a kód nem nyilvánosak, a tervezési elvek viszont ezek:
 
@@ -164,9 +166,6 @@ További, adatvédelmi okból kitakart képernyőfotók kérésre megtekinthető
 
 ## 11. Az operátorról
 
-Andor független elektronikai és villamosmérnök, 40 év gyakorlati tapasztalattal: DC/DC rendszerek, LiFePO4 akkumulátortechnika, szigetüzemű napenergia-tárolás és ipari automatizálás. Mesterségesintelligencia-architektként és felület alapú energiatárolási szakemberként mutatkozik be. Ezt a két MI-s munkamódszert programozói háttér nélkül, rendszerszemléletből tervezte meg és működteti.
+Andor független villamosmérnök, 40 év gyakorlattal az energiatárolás és a teljesítményelektronika területén. Ezt a két MI-s munkamódszert programozói háttér nélkül, rendszerszemléletből tervezte meg és működteti, operátorként. Nyitott arra, hogy csatlakozzon egy csapathoz, amely több MI-s munkafolyamatokat épít vagy tesztel.
 
-Nyitott arra, hogy csatlakozzon egy csapathoz, amely több MI-s munkafolyamatokat épít vagy tesztel.
-
-Weboldal: https://hyperbetteri.github.io
-
+Elérhetőség: hyperbetteri@gmail.com · GitHub-profil: https://github.com/hyperbetteri · Weboldal: https://hyperbetteri.github.io

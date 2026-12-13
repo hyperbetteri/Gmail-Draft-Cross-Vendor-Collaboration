@@ -1,6 +1,6 @@
 <!--
-OBJECT: GITHUB-README-EN | STATE: K (canonical, published) | FINALIZED: 20261213-0258 (Europe/Budapest)
-SOURCE: GITHUB-README-HU 20261213-0258_K (English translation; the Hungarian text is authoritative)
+OBJECT: GITHUB-README-EN | STATE: K (canonical, published) | FINALIZED: 20261213-0306 (Europe/Budapest)
+SOURCE: GITHUB-README-HU 20261213-0306_K (English translation; the Hungarian text is authoritative)
 AUTHOR: Claude motor | ADDRESSEE: public | SHA-256: see the git commit
 -->
 
@@ -37,6 +37,8 @@ In the operator's system every AI service is called a "motor" (engine). The name
 So a `CLAUDE → PLUS` subject line simply means Claude is writing to ChatGPT. This case study is about the first two.
 
 ## 2. How it is built: the principles
+
+**The core principle: complementing, not pitting against each other.** The operator does not make the two motors compete or set them against each other. Under the symbiosis protocol he directs them to make up for each other's development-related shortcomings: what one vendor's model does not see or handles less well, the other supplies. Mutual checking is the means of this, not the goal.
 
 The prompts and the code are not public, but these are the design principles:
 
@@ -164,8 +166,6 @@ Further screenshots, masked for privacy, are available on request.
 
 ## 11. About the operator
 
-Andor is an independent electronics and electrical engineer with 40 years of hands-on experience: DC/DC systems, LiFePO4 battery technology, off-grid solar energy storage and industrial automation. He presents himself as an AI architect and a specialist in surface-based energy storage. He designed and runs this two-AI working method without a programming background, from a systems perspective.
+Andor is an independent electrical engineer with 40 years of hands-on experience in energy storage and power electronics. He designed and runs this two-AI working method as its operator, without a programming background, from a systems perspective. He is open to joining a team that builds or tests multi-AI workflows.
 
-He is open to joining a team that builds or tests multi-AI workflows.
-
-Website: https://hyperbetteri.github.io
+Contact: hyperbetteri@gmail.com · GitHub profile: https://github.com/hyperbetteri · Website: https://hyperbetteri.github.io
