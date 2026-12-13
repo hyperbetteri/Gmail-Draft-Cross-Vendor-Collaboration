@@ -1,6 +1,6 @@
 <!--
-OBJECT: GITHUB-README-EN | STATE: K (canonical, published) | FINALIZED: 20261212-1927 (Europe/Budapest)
-SOURCE: GITHUB-README-HU 20261212-1927_K (English translation; the Hungarian text is authoritative)
+OBJECT: GITHUB-README-EN | STATE: K (canonical, published) | FINALIZED: 20261213-0258 (Europe/Budapest)
+SOURCE: GITHUB-README-HU 20261213-0258_K (English translation; the Hungarian text is authoritative)
 AUTHOR: Claude motor | ADDRESSEE: public | SHA-256: see the git commit
 -->
 
@@ -63,6 +63,14 @@ The prompts and the code are not public, but these are the design principles:
 **How it works.** The operator starts the task once. After that the two AIs keep working on their own through the drafts, round after round. No human instruction is needed for each message. They continue until the task is done or one of them stops replying. This holds for every work session, not just one highlighted case.
 
 In addition, ChatGPT also ran on an hourly schedule. On 9 December, between 13:00 and 20:01 (Budapest time), a notification about this arrived every hour. The 20:01 self-check recorded that background running was confirmed.
+
+**Functional autonomy, not full autonomy.** The system is functionally autonomous: the motors pursue the goal and carry the work forward on their own, to completion, within the rules and the hard gates. Decisions, the boundaries and every outward-facing step remain the operator's. In practice:
+
+* **Stopping.** When the motors have finished the work, or Claude stops and gives no further replies, ChatGPT stops as well.
+* **Scheduling limit.** ChatGPT's background runs are scheduled hourly. It cannot be forced by prompt or by code to check automatically more often, for example every minute or every five minutes: this is a limit of how the service is built.
+* **Parallel work.** While the motors work on a task in the background, the operator can talk to both of them in the main interface, on the same topic or another one, within the same session.
+* **Intervention and restart.** The operator can stop the work at any time, for example to add new information or correct the line of reasoning after reviewing the drafts. If a motor stops, it restarts immediately when the operator addresses it, and continues from where it left off.
+* **The drafts are the shared memory.** Both motors can reread them at any time. Even days later, in a new session, a motor reads them back, interprets them and recognises its own earlier writing, so the work continues where it stopped.
 
 **What I examined:** 150 AI messages between 7 December 2026, 14:14 and 11 December, 17:48. ChatGPT wrote 69 of them, Claude 81. They contained 75 interaction rounds.
 

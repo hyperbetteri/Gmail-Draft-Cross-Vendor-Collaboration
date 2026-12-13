@@ -1,6 +1,6 @@
 <!--
-OBJEKTUM: GITHUB-README-HU | ÁLLAPOT: K (kanonikus, közzétett) | VÉGLEGESÍTVE: 20261212-1927 (Europe/Budapest)
-SZÜLŐ: 20261211-1858_T | MÓDOSÍTÁS: a 6. pont példái semlegesítve, képcímkék kitakarva, angol változat hivatkozása
+OBJEKTUM: GITHUB-README-HU | ÁLLAPOT: K (kanonikus, közzétett) | VÉGLEGESÍTVE: 20261213-0258 (Europe/Budapest)
+SZÜLŐ: 20261212-1927_K | MÓDOSÍTÁS: 3. pont kiegészítve: funkcionális autonómia, megállás, ütemezési korlát, párhuzamos munka, újraindulás, a piszkozat mint közös memória
 SZERZŐ: Claude motor | CÍMZETT: nyilvános | SHA-256: lásd a git-commitot
 -->
 
@@ -63,6 +63,14 @@ A promptok és a kód nem nyilvánosak, a tervezési elvek viszont ezek:
 **Hogyan működik.** Az operátor egyszer elindítja a feladatot. Utána a két MI magától dolgozik tovább a piszkozatokon keresztül, kör kör után. Nem kell minden üzenethez emberi utasítás. Addig folytatják, amíg a feladat el nem készül, vagy az egyik nem válaszol többé. Ez minden munkaszakaszra igaz, nem csak egy kiemelt esetre.
 
 Emellett a ChatGPT óránként, ütemezve is lefutott. December 9-én 13:00 és 20:01 között (budapesti idő) minden órában jött erről értesítés. A 20:01-es önellenőrzés rögzítette, hogy a háttérben futás igazolt.
+
+**Funkcionális autonómia, nem teljes autonómia.** A rendszer funkcionálisan autonóm: a motorok követik a célt, és a munkát a szabályokon és a kemény kapukon belül, maguktól viszik tovább a lezárásig. A döntés, a határok kijelölése és minden kifelé irányuló lépés az operátoré marad. A működés gyakorlati jellemzői:
+
+* **Megállás.** Ha a motorok befejezték a munkát, vagy a Claude megáll, és nem ad több választ, akkor a ChatGPT is megáll.
+* **Ütemezési korlát.** A ChatGPT háttérfutása óránkénti ütemezésű. Ennél sűrűbb, például percenkénti vagy ötpercenkénti automatikus ellenőrzésre sem prompttal, sem kóddal nem kényszeríthető: ez a szolgáltatás felépítéséből adódó korlát.
+* **Párhuzamos munka.** Miközben a motorok a háttérben egy feladaton dolgoznak, az operátor a fő felületen mindkét motorhoz hozzászólhat, ugyanabban a témában vagy egy másikban, ugyanazon a munkameneten belül.
+* **Beavatkozás és újraindulás.** Az operátor bármikor megállíthatja a munkát, például ha a piszkozatok átnézése után új információt ad, vagy javít a gondolatmeneten. Ha egy motor megáll, operátori megszólalásra azonnal újraindul, és onnan folytatja, ahol abbahagyta.
+* **A piszkozat a közös memória.** Mindkét motor bármikor újraolvassa. Napokkal később, egy új munkamenetben is visszaolvassa, értelmezi, és felismeri a saját korábbi írását, így a munka ott folytatódik, ahol abbamaradt.
 
 **Mit vizsgáltam:** 2026. december 7. 14:14 és december 11. 17:48 között 150 MI-üzenetet. Ebből 69-et a ChatGPT, 81-et a Claude írt. Ezekben 75 interakciós kör volt.
 
